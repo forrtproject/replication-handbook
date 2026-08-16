@@ -15,6 +15,7 @@ scholarship
 cat(paste("Last update:", Sys.Date()))
 ```
 
+::: {.content-visible when-format="pdf"}
 ## How to Cite
 
 Please cite this handbook as:
@@ -24,5 +25,6 @@ Brohmer, H., Field, S. M., Goltermann, J., Hüffmeier, J., Moser, V.,
 Pennington, C. R., Pittelkow, M.-M., Schöch, C., Silverstein, P., van
 Ravenzwaaij, D., Wagge, J. R., Willoughby, L. M., Azevedo, F. (2026).
 *Handbook for Reproduction and Replication Studies.* Retrieved from
-<https://forrt.org/replication-handbook/>,
+<https://forrt.org/replication-handbook/>.
 <https://doi.org/10.5281/zenodo.16990114> \*shared first authorship
+:::
