@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -63,10 +66,10 @@ div.csl-indent {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8f2481fac337f33222e91caf6a1fd681.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-94ed2fd90ac40e6415db4c7ee890a1b2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -96,7 +99,7 @@ div.csl-indent {
 }</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -153,7 +156,7 @@ window.Quarto = {
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Handbook for Reproduction and Replication Studies</a> 
         <div class="sidebar-tools-main tools-wide">
-    <a href="https://github.com/forrtproject/replication_guide/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="https://github.com/forrtproject/replication-handbook/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
     <a href="./Handbook-for-Reproduction-and-Replication-Studies.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
   <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
   <div class="quarto-reader-toggle-btn">
@@ -194,7 +197,7 @@ window.Quarto = {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./understanding.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Understanding Replications and Reproductions</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Understanding Reproductions and Replications</span></span></a>
   </div>
 </li>
       </ul>
@@ -266,7 +269,7 @@ window.Quarto = {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Conclusion and Checklist</span></a>
+ <span class="menu-text">Conclusion</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -297,14 +300,20 @@ window.Quarto = {
       <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./appendix_checklist.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Reproduction and Replication Checklist</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./contributions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Author Contributions</span></span></a>
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Author Contributions</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./appendix_templates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Email templates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Email templates</span></span></a>
   </div>
 </li>
       </ul>
@@ -360,7 +369,7 @@ window.Quarto = {
 </div>
 <div class="callout-body-container callout-body">
   <p>This is a preliminary version. Feedback welcome:
-  <a href="mailto:lukas.roeseler@uni-muenster.de">lukas.roeseler@uni-muenster.de</a> or <a href="https://github.com/forrtproject/replication_handbook/issues">GitHub</a>.</p>
+  <a href="mailto:lukas.roeseler@uni-muenster.de">lukas.roeseler@uni-muenster.de</a> or <a href="https://github.com/forrtproject/replication-handbook/issues">GitHub</a>.</p>
 </div>
 </div>
 <div class="callout callout-style-default callout-tip no-icon callout-titled">
@@ -674,7 +683,8 @@ Table&nbsp;7.1: Criteria to operationalize replication success <span class="cita
 <section id="hidden-moderator-account" class="level3" data-number="7.2.1">
 <h3 data-number="7.2.1" class="anchored" data-anchor-id="hidden-moderator-account"><span class="header-section-number">7.2.1</span> Hidden Moderator Account</h3>
 <p>One challenge for replication researchers is the identification of hidden/unknown confounds that may influence or bias the phenomenon under study. Each study has a set of potential extraneous or unknown moderator variables that is unique to it. These may seem trivial, such as the brightness of an experimental laboratory, or important, such as a cultural difference between the replicating and original studies. Yet even seemingly trivial differences <em>could</em> potentially change results. Often statistical and methodological choices are made to circumvent or attenuate these issues. However, for some paradigms, these variables could be unknown to the original researcher <span class="citation" data-cites="Fiedler2011">(<a href="references.html#ref-Fiedler2011" role="doc-biblioref">Fiedler, 2011</a>)</span>. These are referred to in the literature as unknown moderators, background variables, hidden moderators or fringe variables. While they are always a way to reject unpleasant replication results, they can potentially bias replications, which highlights that a single replication is never entirely conclusive (though it might raise enough doubts that researchers do not see the value in addressing the remaining uncertainty). It should be noted that the same argument <em>could</em> be applied to raise doubts about any original study, questioning whether the effect is really due to the hypothesised cause or due to some hidden moderator or background variable. Clearly a skeptic who stops at that level would not be taken very seriously, so that it is important to move conversations about replication failure beyond general suspicion of hidden moderators.</p>
-<p><span class="citation" data-cites="Bargh2006">(<a href="references.html#ref-Bargh2006" role="doc-biblioref">Bargh, 2006</a>)</span> suggested that the evidence generated by empirical findings far outweighs the resources of (social) psychology to conceptualize and understand the mechanisms underlying their effects. Therefore, boundary conditions are not easily specified, which can impact both direct and conceptual replication success. Replication failure indicates that the original claim does not generalise to the setting of the replication. Whether that generalises to the setting of the original study needs to be considered in light of theory, and might be a legitimate matter of contention.</p>
+<p><span class="citation" data-cites="Bargh2006">Bargh (<a href="references.html#ref-Bargh2006" role="doc-biblioref">2006</a>)</span> suggested that the evidence generated by empirical findings far outweighs the resources of (social) psychology to conceptualize and understand the mechanisms underlying their effects. Therefore, boundary conditions are not easily specified, which can impact both direct and conceptual replication success. Replication failure indicates that the original claim does not generalise to the setting of the replication. Whether that generalises to the setting of the original study needs to be considered in light of theory, and might be a legitimate matter of contention.</p>
+<p>These difficulties point to a partly irreducible source of disagreement about replication success. Because experimental control is limited and the space of possible moderators is vast, experts often cannot decide unambiguously whether divergent results reflect a genuine failure to replicate the original effect or a violation of the <em>ceteris paribus</em> assumption between the original study and the replication, a version of Collins’ experimenter’s regress that Sarisoy <span class="citation" data-cites="Sarisoy2025">(<a href="references.html#ref-Sarisoy2025" role="doc-biblioref">2025</a>)</span> examines in detail. On this account, sustained disagreement about whether a replication succeeded can reflect legitimate normative judgements that researchers make when the evidence underdetermines the conclusion, rather than necessarily indicating poor research practice. Sarisoy argues that such disagreements become more tractable once researchers are transparent about a replication’s intended <em>epistemic function</em>, whether it is designed to test the reliability (stability) of an effect, to probe a specific validity threat, or to assess generalisation to a new context, because each function carries different standards for what would count as success. Declaring this purpose, in addition to pre-specifying which effects are of primary interest (see <a href="#sec-success-criteria" class="quarto-xref"><span>Section 7.1</span></a>), helps to recast debates as disagreements about what a replication was meant to show.</p>
 </section>
 </section>
 <section id="sec-differences-and-interpretation" class="level2" data-number="7.3">
@@ -742,7 +752,10 @@ Nelson, L. D., Simmons, J., &amp; Simonsohn, U. (2018). Psychology’s renaissan
 Patil, P., Peng, R. D., &amp; Leek, J. T. (2016). What should researchers expect when they replicate studies? A statistical view of replicability in psychological science. <em>Perspectives on Psychological Science</em>, <em>11</em>(4), 539–544. <a href="https://doi.org/10.1177/1745691616646366">https://doi.org/10.1177/1745691616646366</a>
 </div>
 <div id="ref-RoselerWallrich2024" class="csl-entry" role="listitem">
-Röseler, L., &amp; Wallrich, L. (2024). <em>FReD: Interfaces to the FORRT replication database</em>. <a href="http://forrt.org/FReD/">http://forrt.org/FReD/</a>
+Röseler, L., &amp; Wallrich, L. (2024). <em>FReD: Interfaces to the FORRT replication database</em>. Retrieved June 20, 2026, from <a href="https://forrt.org/fred/">https://forrt.org/fred/</a>
+</div>
+<div id="ref-Sarisoy2025" class="csl-entry" role="listitem">
+Sarisoy, J. (2025). Why we disagree about the success of replications. <em>Journal for General Philosophy of Science</em>, <em>56</em>(3), 307–324. <a href="https://doi.org/10.1007/s10838-024-09709-1">https://doi.org/10.1007/s10838-024-09709-1</a>
 </div>
 <div id="ref-SchauerHedges2021" class="csl-entry" role="listitem">
 Schauer, J. M., &amp; Hedges, L. V. (2021). Reconsidering statistical methods for assessing replication. <em>Psychological Methods</em>, <em>26</em>(1), 127–139. <a href="https://doi.org/10.1037/met0000302">https://doi.org/10.1037/met0000302</a>
@@ -1184,7 +1197,7 @@ Zhou, H., &amp; Fishbach, A. (2016). The pitfall of experimenting on the web: Ho
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Röseler, L.*, Wallrich, L.*, Hartmann, H., Altegoer, L., Boyce, V., Field, S., Goltermann, J., Hüffmeier, J., Moser, V., Pennington, C. R., Pittelkow, M.-M., Silverstein, P., van Ravenzwaaij, D., Azevedo, F. (2026). Handbook for Reproduction and Replication Studies. Retrieved from https://forrt.org/replication_handbook. https://doi.org/10.5281/zenodo.16990114 *shared first authorship</p>
+<p>Röseler, L.*, Wallrich, L.*, Hartmann, H., Altegoer, L., Boyce, V., Field, S., Goltermann, J., Hüffmeier, J., Moser, V., Pennington, C. R., Pittelkow, M.-M., Silverstein, P., van Ravenzwaaij, D., Azevedo, F. (2026). Handbook for Reproduction and Replication Studies. Retrieved from https://forrt.org/replication-handbook/. https://doi.org/10.5281/zenodo.16990114 *shared first authorship</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

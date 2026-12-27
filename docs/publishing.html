@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -63,10 +66,10 @@ div.csl-indent {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-8f2481fac337f33222e91caf6a1fd681.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-94ed2fd90ac40e6415db4c7ee890a1b2.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -124,7 +127,7 @@ div.csl-indent {
     <div class="sidebar-title mb-0 py-0">
       <a href="./">Handbook for Reproduction and Replication Studies</a> 
         <div class="sidebar-tools-main tools-wide">
-    <a href="https://github.com/forrtproject/replication_guide/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
+    <a href="https://github.com/forrtproject/replication-handbook/" title="Source Code" class="quarto-navigation-tool px-1" aria-label="Source Code"><i class="bi bi-github"></i></a>
     <a href="./Handbook-for-Reproduction-and-Replication-Studies.pdf" title="Download PDF" class="quarto-navigation-tool px-1" aria-label="Download PDF"><i class="bi bi-file-pdf"></i></a>
   <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
   <div class="quarto-reader-toggle-btn">
@@ -165,7 +168,7 @@ div.csl-indent {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./understanding.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Understanding Replications and Reproductions</span></span></a>
+ <span class="menu-text"><span class="chapter-number">2</span>&nbsp; <span class="chapter-title">Understanding Reproductions and Replications</span></span></a>
   </div>
 </li>
       </ul>
@@ -237,7 +240,7 @@ div.csl-indent {
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
             <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
- <span class="menu-text">Conclusion and Checklist</span></a>
+ <span class="menu-text">Conclusion</span></a>
           <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
             <i class="bi bi-chevron-right ms-2"></i>
           </a> 
@@ -268,14 +271,20 @@ div.csl-indent {
       <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./appendix_checklist.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Reproduction and Replication Checklist</span></span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./contributions.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">A</span>&nbsp; <span class="chapter-title">Author Contributions</span></span></a>
+ <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Author Contributions</span></span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./appendix_templates.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">B</span>&nbsp; <span class="chapter-title">Email templates</span></span></a>
+ <span class="menu-text"><span class="chapter-number">C</span>&nbsp; <span class="chapter-title">Email templates</span></span></a>
   </div>
 </li>
       </ul>
@@ -319,7 +328,7 @@ div.csl-indent {
 </div>
 <div class="callout-body-container callout-body">
   <p>This is a preliminary version. Feedback welcome:
-  <a href="mailto:lukas.roeseler@uni-muenster.de">lukas.roeseler@uni-muenster.de</a> or <a href="https://github.com/forrtproject/replication_handbook/issues">GitHub</a>.</p>
+  <a href="mailto:lukas.roeseler@uni-muenster.de">lukas.roeseler@uni-muenster.de</a> or <a href="https://github.com/forrtproject/replication-handbook/issues">GitHub</a>.</p>
 </div>
 </div>
 <p>The final step of replication research is publishing and communicating the results. Researchers should adhere to best practices of transparency and openness promotion guidelines <span class="citation" data-cites="GrantEtAl2024">(TOP, <a href="references.html#ref-GrantEtAl2024" role="doc-biblioref">Grant et al., 2024</a>)</span> and to the reporting standards of their respective field <span class="citation" data-cites="openpsychdataJARS">(e.g., JARS standards for reporting psychology replications, <a href="references.html#ref-openpsychdataJARS" role="doc-biblioref">Association, n.d.</a>)</span>. For example, they should report a link to the preregistration, analysis plan, and analysis script, share all materials and data (if possible in light of ethical and legal limitations) under an open license <span class="citation" data-cites="JanzFreese2021">(see also <a href="references.html#ref-JanzFreese2021" role="doc-biblioref">Janz &amp; Freese, 2021</a>)</span>, and report methods and results comprehensively. Finally, in writing the report, reproduction and replication authors should be mindful of their language. Ideally, being replicated would be an honor for authors since other researchers deem their findings important but a failed replication could potentially harm the reputation of the original and increase distrust towards them among their peers. We recommend a descriptive and impersonal language. When criticizing bad documentation, no access to data, or brevity in methods replication authors should keep in mind the historical context of the original publication. For example, sharing data was much more difficult in the 1990s and not required in many areas until recently.</p>
@@ -444,7 +453,7 @@ Table&nbsp;8.2: Active journals dedicated to reproductions and replications.
 <td>Brill</td>
 <td>Mathematics</td>
 <td>Replications</td>
-<td><a href="https://brill.com/view/journals/irme/irme-overview.xml?language=en&amp;srsltid=AfmBOooxZRylPrqSX3o4zW1ZC22bvSkgbvo7KWyG9cew10PCDjfAOBD3">https://brill.com/view/journals/irme/irme-overview.xml</a></td>
+<td><a href="https://brill.com/view/journals/irme/irme-overview.xml">https://brill.com/view/journals/irme/irme-overview.xml</a></td>
 </tr>
 </tbody>
 </table>
@@ -476,7 +485,7 @@ Koole, S. L., &amp; Lakens, D. (2012). Rewarding replications: A sure and simple
 Röseler, L., Hein, M., &amp; Oppong Boakye, P. (2025). <em>Standardized reproduction and replication templates (StaRT)</em>. <a href="https://doi.org/10.17605/OSF.IO/BRXTD">https://doi.org/10.17605/OSF.IO/BRXTD</a>
 </div>
 <div id="ref-Srivastava2012" class="csl-entry" role="listitem">
-Srivastava, S. (2012). <em>A pottery barn rule for scientific journals</em>. <em>The Hardest Science</em> blog. <a href="https://thehardestscience.com/2012/09/27/a-pottery-barn-rule-for-scientific-journals">https://thehardestscience.com/2012/09/27/a-pottery-barn-rule-for-scientific-journals</a>
+Srivastava, S. (2012). <em>A pottery barn rule for scientific journals</em>. <em>The Hardest Science</em> blog. Retrieved June 20, 2026, from <a href="https://thehardestscience.com/2012/09/27/a-pottery-barn-rule-for-scientific-journals">https://thehardestscience.com/2012/09/27/a-pottery-barn-rule-for-scientific-journals</a>
 </div>
 </div>
 
@@ -905,7 +914,7 @@ Srivastava, S. (2012). <em>A pottery barn rule for scientific journals</em>. <em
       &nbsp;
     </div>   
     <div class="nav-footer-center">
-<p>Röseler, L.*, Wallrich, L.*, Hartmann, H., Altegoer, L., Boyce, V., Field, S., Goltermann, J., Hüffmeier, J., Moser, V., Pennington, C. R., Pittelkow, M.-M., Silverstein, P., van Ravenzwaaij, D., Azevedo, F. (2026). Handbook for Reproduction and Replication Studies. Retrieved from https://forrt.org/replication_handbook. https://doi.org/10.5281/zenodo.16990114 *shared first authorship</p>
+<p>Röseler, L.*, Wallrich, L.*, Hartmann, H., Altegoer, L., Boyce, V., Field, S., Goltermann, J., Hüffmeier, J., Moser, V., Pennington, C. R., Pittelkow, M.-M., Silverstein, P., van Ravenzwaaij, D., Azevedo, F. (2026). Handbook for Reproduction and Replication Studies. Retrieved from https://forrt.org/replication-handbook/. https://doi.org/10.5281/zenodo.16990114 *shared first authorship</p>
 </div>
     <div class="nav-footer-right">
       &nbsp;

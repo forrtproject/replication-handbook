@@ -29,7 +29,7 @@ Based on reviews by R1 (Hannah Fraser), R2 (Vittorio Iacovella), R3 (Wolf Vanpae
 - [ ] Figure 1.1: Consider adding a vertical dashed line around 2010 to mark the replication crisis. (R2) (→ #26)
 - [x] Clarify "developed actively" phrasing — currently ambiguous whether this is positive or negative. (R1)
 - [x] Check the 1% replication rate claim (citing Perry et al., 2022) — R2 notes the actual rate appears at least 10x lower in the reference. (R2) **Fact-checked: Perry et al. report overall yearly rates of ~0.2%, with some individual journals reaching 1-2%. Changed to "well below 1%".**
-- [ ] Improve the replication rate discussion - currently based on 1 very narrow paper (education) (Lukas) (→ #14)
+- [x] Improve the replication rate discussion - currently based on 1 very narrow paper (education) (Lukas) (→ #14) **Added Makel et al. (2012), who report 1.07% for the 100 highest-impact psychology journals, alongside Perry et al.'s ~0.2% per year for education. Replication success rates stay out of Chapter 1; they belong to #12.**
 
 
 ### Chapter 2: Understanding Replications and Reproductions
@@ -56,19 +56,20 @@ Based on reviews by R1 (Hannah Fraser), R2 (Vittorio Iacovella), R3 (Wolf Vanpae
 
 ### Chapter 5: Execution of Reproductions
 - [x] Section 5.4 (Preregistration): Remove or substantially revise the paragraph about fraudulent preregistration claims — it's confused and not relevant to whether one should preregister. (R1)
-- [ ] Section 5.4: Consider suggesting development of reproduction protocol on randomly re-ordered data (preserves distributional info without directional results). (R1) (→ #18)
+- [x] Section 5.4: Consider suggesting development of reproduction protocol on randomly re-ordered data (preserves distributional info without directional results). (R1) (→ #18) **Added as blinded analysis, citing Dutilh et al. (2021) and MacCoun and Perlmutter (2015). Shuffle the outcome and leave the predictors intact, which is their recommendation for regression designs; shuffling condition labels can warp within-cell distributions.**
 - [x] Section 5.5 (Deviations): Remove the sentence about journal requirements (e.g., JOPD, Journal of Robustness Reports) — it doesn't relate to deviations. (R1)
-- [ ] Section 5.2: Give the "Reproduction before Replication" subsection about robustness reproductions its own paragraph. (R1) (→ #18)
+- [x] Section 5.2: Give the "Reproduction before Replication" subsection about robustness reproductions its own paragraph. (R1) (→ #18) **Now §4.2 in planning.qmd after the restructure.**
 - [ ] Add discussion of what "the same" means (or reference where it's discussed later). (R1) (→ #28)
 
 ### Chapter 6: Execution of Replications
 - [x] Section 6.1: Be cautious about stating "A rejection due to the results is not possible" for Registered Reports — policies vary by journal, and avoid framing RRs solely as publication security. (R2)
-- [ ] Section 6.2.1 (Small Telescope): Rewrite explanation for clarity — currently hard to follow and the "rule of thumb" from Simonsohn 2015 feels insufficiently explained. (R1) (→ #19)
-- [ ] Section 6.2.1: Link Small Telescope approach to the Open Science Collaboration (2015) reproducibility study. (R2) (→ #19)
-- [ ] Section 6.3: Tie changes in methods back to deductive/inductive reasoning and underlying theory. (R1) (→ #19)
-- [ ] Section 6.4 (Piloting): Rewrite to better link the two paragraphs. (R1) (→ #19)
+- [x] Section 6.2.1 (Small Telescope): Rewrite explanation for clarity — currently hard to follow and the "rule of thumb" from Simonsohn 2015 feels insufficiently explained. (R1) (→ #19) **Explained that d33 follows from the original sample size alone, so the required replication sample comes out as a fixed multiple of it.**
+- [x] Section 6.2.1: Link Small Telescope approach to the Open Science Collaboration (2015) reproducibility study. (R2) (→ #19) **Framed as an interpretive lens on the RP:P results. Simonsohn (2015) names the Reproducibility Project as a motivation for his approach, citing the protocol paper (Open Science Collaboration, 2012), but he does not analyse its results: RP:P results were published five months after his article. His worked examples are individual replications, mainly Zhong and Liljenquist's (2006) Study 1. Do not restate the link as an analysis Simonsohn carried out.**
+- [x] Section 6.3: Tie changes in methods back to deductive/inductive reasoning and underlying theory. (R1) (→ #19)
+- [x] Section 6.4 (Piloting): Rewrite to better link the two paragraphs. (R1) (→ #19)
 - [x] Section 6.4.1 (Collaborating with Original Authors): Reduce examples — keep only the most interesting one and cite the rest. (R1)
-- [ ] Section 6.1: Review for replication-specific content — much of it is general preregistration advice that may already be familiar to the target audience. (R3) (→ #19)
+- [x] Section 6.1: Review for replication-specific content — much of it is general preregistration advice that may already be familiar to the target audience. (R3) (→ #19)
+- [ ] Section 6.1: R1 calls the sequential-criteria, manipulation-check and Boyce et al. material "incomplete advice about how to implement preregistration" and would prefer a pointer to resources instead (`metaror_reviews.md:69`). Decide whether to cut it. (R1)
 - [x] Deviations from preregistration: Give them their own section header in Chapter 6 (as done in Chapter 5) for consistency. (R1)
 
 ### Chapter 7: Discussion
