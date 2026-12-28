@@ -20,7 +20,7 @@ cat(paste("Last update:", Sys.Date()))
 Please cite this handbook as:
 
 Röseler, L.\*, Wallrich, L.\*, Hartmann, H., Altegoer, L., Boyce, V.,
-Brohmer, H., Field, S., Goltermann, J., Hüffmeier, J., Moser, V.,
+Brohmer, H., Field, S. M., Goltermann, J., Hüffmeier, J., Moser, V.,
 Pennington, C. R., Pittelkow, M.-M., Schöch, C., Silverstein, P., van
 Ravenzwaaij, D., Wagge, J. R., Willoughby, L. M., Azevedo, F. (2026).
 *Handbook for Reproduction and Replication Studies.* Retrieved from
