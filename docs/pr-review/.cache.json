@@ -104,54 +104,6 @@
    "otherFiles": []
   }
  },
- "68": {
-  "head": "a8c754f180b2dd33675917ef25a64ee7be4a2139",
-  "tool": "9d514d406092",
-  "entry": {
-   "number": 68,
-   "title": "Rename the FORRT Replication Database to FLoRA (#49)",
-   "url": "https://github.com/forrtproject/replication-handbook/pull/68",
-   "author": "LukasWallrich",
-   "updated": "2026-12-28",
-   "branch": "content/issue-49-flora",
-   "chapters": [
-    {
-     "file": "choosing_study.qmd",
-     "title": "Choosing the Target Study",
-     "href": "68/choosing_study.html",
-     "hunks": 1
-    },
-    {
-     "file": "publishing.qmd",
-     "title": "Communicating and Publishing",
-     "href": "68/publishing.html",
-     "hunks": 1
-    }
-   ],
-   "otherFiles": []
-  }
- },
- "67": {
-  "head": "053cd05b537a2df073e5148cd4dcca5bc953a426",
-  "tool": "9d514d406092",
-  "entry": {
-   "number": 67,
-   "title": "Show the How to Cite section only in the PDF (#45)",
-   "url": "https://github.com/forrtproject/replication-handbook/pull/67",
-   "author": "LukasWallrich",
-   "updated": "2026-12-28",
-   "branch": "content/issue-45-landing-cite",
-   "chapters": [
-    {
-     "file": "index.qmd",
-     "title": "index",
-     "href": "67/index.html",
-     "hunks": 3
-    }
-   ],
-   "otherFiles": []
-  }
- },
  "76": {
   "head": "b943b6283aac039e40ed927b1f037ca9ab4e93f2",
   "tool": "9d514d406092",
