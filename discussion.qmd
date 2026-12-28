@@ -221,7 +221,7 @@ Borgstede and Scholz [-@BorgstedeScholz2021] and Freese and Peterson
     theory. For example, different results (i.e., replication failures)
     cast doubts on the *theory* regardless of the replication type.
 
-## Comments from the Original Study’s Authors
+## Comments from the Original Study’s Authors {#sec-author-comments}
 
 If the replication results do not converge with the original results,
 replication researchers can reach out to the original study’s authors

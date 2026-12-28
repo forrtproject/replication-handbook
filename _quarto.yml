@@ -325,7 +325,6 @@ book:
         - choosing_study.qmd
         - planning.qmd
         - execution_reproductions.qmd
-        - execution_replications.qmd
         - discussion.qmd
         - publishing.qmd
     - part: "Advanced Topics and Applications"

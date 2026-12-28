@@ -1,6 +1,42 @@
 ---
-title: "Execution of Reproductions"
+title: "Executing Replications and Reproductions"
+aliases:
+  - execution_replications.html
 ---
+
+Whether we plan to reproduce a result with the original data or to
+replicate it with new data, we need to specify which claim we
+want to assess. We may also need to ask the original authors for
+materials or details of the procedure.
+
+## Contacting Authors
+
+If the report omits details needed to reproduce or replicate a study,
+we recommend contacting the original authors. It will often be necessary to contact the authors
+more than once because missing descriptions of details of the original
+study only become apparent during planning. In
+most cases, the original paper identifies one of the authors as
+“corresponding author” with an e-mail address. We recommend a quick web
+search to check if this is the current email address, as researchers
+frequently change institutions and thus e-mail addresses. Sometimes, it
+may be most helpful to write to the last authors instead, who tend to
+have more stable e-mail addresses, or to copy all authors into the
+email. Templates for asking for materials and sharing replication
+results can be found in @sec-appendix-templates. Note that
+original authors may not respond due to institutional changes or not
+being active in academia anymore.
+
+## Identification of Claims
+
+Statistical analyses and their results are always used as a way to
+evaluate a certain claim. While Ankel-Peters et al.
+[-@AnkelPetersEtAl2025] recommend reproductions to identify “results
+\[that\] are essential for the paper's main argument to hold“, we
+acknowledge that a reproduction or replication can also focus on
+secondary results if they are relevant in some other context. In either case, researchers
+should justify their choice of claim in the reproduction or replication report.
+
+## Reproductions
 
 ::: {.callout-tip icon="false"}
 **Key takeaways**
@@ -21,7 +57,7 @@ compare findings. Any deviations from the original procedure should be
 clearly reported, and the discussion should evaluate success, explain
 differences, and include relevant feedback from the original authors.
 
-*After this chapter, you will know:*
+*After this section, you will know:*
 
 -   Why is it important to secure both data and code before attempting a
     reproduction?
@@ -33,7 +69,7 @@ differences, and include relevant feedback from the original authors.
     success and discrepancies?
 :::
 
-## Gathering resources
+### Gathering resources
 
 Prerequisites for reproduction studies are available data and ideally
 also code. These are usually linked within the manuscript and shared via
@@ -63,34 +99,7 @@ provide a table for reporting results from the computational
 reproduction that includes resource availability (e.g., raw data,
 cleaning code, analysis code).
 
-## Contacting Authors
-
-Reproduction authors may have to contact the original authors if there
-is something missing. It will often be necessary to contact the authors
-more than once because missing descriptions of details of the original
-study only become apparent once the replication study is planned. In
-most cases, the original paper identifies one of the authors as
-“corresponding author” with an e-mail address. We recommend a quick web
-search to check if this is the current email address, as researchers
-frequently change institutions and thus e-mail addresses. Sometimes, it
-may be most helpful to write to the last authors instead, who tend to
-have more stable e-mail addresses, or to copy all authors into the
-email. Templates for asking for materials and sharing replication
-results can be found in Section @sec-appendix-templates. Note that
-original authors may not respond due to institutional changes or not
-being active in academia anymore.
-
-## Identification of Claims
-
-Statistical analyses and their results are always used as a way to
-evaluate a certain claim. While Ankel-Peters et al.
-[-@AnkelPetersEtAl2025] recommend reproductions to identify “results
-\[that\] are essential for the paper's main argument to hold“, we
-acknowledge that a reproduction can also focus on secondary results if
-they are relevant in some other context. In either case, reproduction
-researchers need to justify the choice of the claim in their report
-
-## Preregistration
+### Preregistration
 
 Preregistrations contain a description of the planned study or analysis
 prior to their execution. This way, they can reduce researchers’
@@ -121,7 +130,7 @@ protocol on the blinded data, and only then applying it unchanged to the
 intact data, reduces the risk that analytic choices are adjusted, consciously
 or not, to produce a particular result.
 
-## Deviations
+### Deviations
 
 Reproductions may aim to test whether the precise same approach yields the
 same result, or whether deliberate deviations make a difference. Either approach
@@ -132,7 +141,7 @@ necessary during the analysis, they should still be reported
 transparently in the final report. Documenting all such changes, whether
 planned or emergent, increases trust in the reproduction, and makes it easier to interpret its results.
 
-## Analysis
+### Analysis
 
 The main part of the reproduction is the analysis. Factors that are
 potentially relevant for reproduction success include the software of
@@ -158,7 +167,7 @@ specification curves [@SimonsohnEtAl2020; see also @MazeiEtAl2025]. We
 strongly recommend reproduction researchers to consult the respective
 resources for further details.
 
-## Discussion
+### Discussion
 
 The discussion section should include a clear evaluation of the
 reproduction success on different levels [@AnkelPetersEtAl2025].
@@ -166,4 +175,7 @@ Researchers should report possible reasons for failure (e.g., objective
 coding errors, changes in software packages) and the role of differences
 between the original and the reproduction studies’ results with respect
 to their conclusions. Finally, if the original authors provided
-comments, the reproduction report should include a discussion of them.
+comments, the reproduction report should include a discussion of them
+(see @sec-author-comments).
+
+{{< include _execution_replications.qmd >}}
