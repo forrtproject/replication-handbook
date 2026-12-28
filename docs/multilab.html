@@ -72,6 +72,9 @@ div.csl-indent {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-aa59130a9d80c329ba7fccc8bc98eaee.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -409,7 +412,7 @@ Tip
 Figure&nbsp;11.1: Concepts of studies that make use of different good practices. Registered Multi-Lab Replication Studies are also known as Registered Replication Reports in some journals.
 </figcaption>
 <div aria-describedby="fig-mls-concepts-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/multilab_concepts.png" class="img-fluid figure-img">
+<a href="images/multilab_concepts.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Figure&nbsp;11.1: Concepts of studies that make use of different good practices. Registered Multi-Lab Replication Studies are also known as Registered Replication Reports in some journals."><img src="images/multilab_concepts.png" class="img-fluid figure-img"></a>
 </div>
 </figure>
 </div>
@@ -446,7 +449,7 @@ Figure&nbsp;11.1: Concepts of studies that make use of different good practices.
 Figure&nbsp;11.2: Simplified timeline of an MLS.
 </figcaption>
 <div aria-describedby="fig-mls-timeline-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/multilab_timeline.png" class="img-fluid figure-img">
+<a href="images/multilab_timeline.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="Figure&nbsp;11.2: Simplified timeline of an MLS."><img src="images/multilab_timeline.png" class="img-fluid figure-img"></a>
 </div>
 </figure>
 </div>
@@ -1061,6 +1064,38 @@ Wang, K., Goldenberg, A., Dorison, C. A., Miller, J. K., Uusberg, A., Lerner, J.
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 

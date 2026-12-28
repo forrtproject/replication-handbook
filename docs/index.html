@@ -69,6 +69,9 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
 <link href="site_libs/bootstrap/bootstrap-aa59130a9d80c329ba7fccc8bc98eaee.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -301,10 +304,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
-  <li><a href="#abstract" id="toc-abstract" class="nav-link active" data-scroll-target="#abstract">Summary</a>
-  <ul class="collapse">
-  <li><a href="#how-to-cite" id="toc-how-to-cite" class="nav-link" data-scroll-target="#how-to-cite">How to Cite</a></li>
-  </ul></li>
+  <li><a href="#abstract" id="toc-abstract" class="nav-link active" data-scroll-target="#abstract">Summary</a></li>
   </ul>
 </nav>
     </div>
@@ -509,20 +509,15 @@ ul.task-list li input[type="checkbox"] {
 </div>
 <p>The practice of retesting published results with the same data (reproduction) or new data (replication) is currently gaining traction in the social sciences, owing to multiple failures to reproduce and replicate published findings. Along with increased skepticism have come guidelines for the repeated testing of hypotheses from various disciplines and fields. This guide aims to enable researchers to conduct high-quality reproductions and replications across social science disciplines. First we summarize recent developments, then provide a comprehensive guide to carrying out reproductions and replications, and finally present examples for how guidance needs to be tailored for specific fields (MRI research and computational literary studies), for organizing multi-lab studies, and for teaching replication with students. Our guide covers the entire research process: choosing a target study, deciding between different types of reproductions and replications, planning and running the new study, analyzing the results, discussing outcomes in the light of potential differences, and publishing a report.</p>
 <p><em>Keywords</em>: replication, repetitive research, reproducibility, meta-science, meta-research, open science, open research, open scholarship</p>
-<p><img src="images/clipboard-410410403.png" class="img-fluid" width="316"></p>
-<p><img src="images/mücos_forrt.png" class="img-fluid" width="298"></p>
+<p><a href="images/clipboard-410410403.png" class="lightbox" data-gallery="quarto-lightbox-gallery-1"><img src="images/clipboard-410410403.png" class="img-fluid" width="316"></a></p>
+<p><a href="images/mücos_forrt.png" class="lightbox" data-gallery="quarto-lightbox-gallery-2"><img src="images/mücos_forrt.png" class="img-fluid" width="298"></a></p>
 <div class="cell">
 <div class="cell-output cell-output-stdout">
 <pre><code>Last update: 2026-12-28</code></pre>
 </div>
 </div>
-<section id="how-to-cite" class="level2">
-<h2 class="anchored" data-anchor-id="how-to-cite">How to Cite</h2>
-<p>Please cite this handbook as:</p>
-<p>Röseler, L.*, Wallrich, L.*, Hartmann, H., Altegoer, L., Boyce, V., Brohmer, H., Field, S. M., Goltermann, J., Hüffmeier, J., Moser, V., Pennington, C. R., Pittelkow, M.-M., Schöch, C., Silverstein, P., van Ravenzwaaij, D., Wagge, J. R., Willoughby, L. M., Azevedo, F. (2026). <em>Handbook for Reproduction and Replication Studies.</em> Retrieved from <a href="https://forrt.org/replication-handbook/" class="uri">https://forrt.org/replication-handbook/</a>, <a href="https://doi.org/10.5281/zenodo.16990114" class="uri">https://doi.org/10.5281/zenodo.16990114</a> *shared first authorship</p>
 
 
-</section>
 </section>
 
 </main> <!-- /main -->
@@ -1049,6 +1044,38 @@ ul.task-list li input[type="checkbox"] {
     </div>
   </div>
 </footer>
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
 
 
 
