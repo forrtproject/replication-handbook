@@ -255,33 +255,6 @@
    "otherFiles": []
   }
  },
- "72": {
-  "head": "626a60a4dbd79d7dd530f23c3b5b94744974a0af",
-  "tool": "9d514d406092",
-  "entry": {
-   "number": 72,
-   "title": "Merge adversarial collaborations into the original-authors section (#55)",
-   "url": "https://github.com/forrtproject/replication-handbook/pull/72",
-   "author": "LukasWallrich",
-   "updated": "2026-12-28",
-   "branch": "content/issue-55-adversarial-collaborations",
-   "chapters": [
-    {
-     "file": "choosing_study.qmd",
-     "title": "Choosing the Target Study",
-     "href": "72/choosing_study.html",
-     "hunks": 1
-    },
-    {
-     "file": "execution_replications.qmd",
-     "title": "Execution of Replications",
-     "href": "72/execution_replications.html",
-     "hunks": 3
-    }
-   ],
-   "otherFiles": []
-  }
- },
  "78": {
   "head": "4126d2e21f33c1d10a4c54a5490b68f74dc5bc1a",
   "tool": "9d514d406092",
