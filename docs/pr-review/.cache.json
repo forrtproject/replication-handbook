@@ -256,14 +256,14 @@
   }
  },
  "72": {
-  "head": "426d9f8c4448df9ad7d126b998ff299ef3fb9233",
+  "head": "d3db18c3f7bdd4052d2e277a70e590fb744a8f1b",
   "tool": "9d514d406092",
   "entry": {
    "number": 72,
    "title": "Merge adversarial collaborations into the original-authors section (#55)",
    "url": "https://github.com/forrtproject/replication-handbook/pull/72",
    "author": "LukasWallrich",
-   "updated": "2026-08-16",
+   "updated": "2026-12-28",
    "branch": "content/issue-55-adversarial-collaborations",
    "chapters": [
     {
