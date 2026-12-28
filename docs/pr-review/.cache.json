@@ -413,34 +413,5 @@
     "references.bib"
    ]
   }
- },
- "82": {
-  "head": "6bfdf7cb738047387e994311cd28a5cb3737a0dd",
-  "tool": "9d514d406092",
-  "entry": {
-   "number": 82,
-   "title": "Restore both MRI citations and remove nested citation brackets (#3)",
-   "url": "https://github.com/forrtproject/replication-handbook/pull/82",
-   "author": "LukasWallrich",
-   "updated": "2026-12-28",
-   "branch": "content/issue-3-citation-formatting",
-   "chapters": [
-    {
-     "file": "choosing_study.qmd",
-     "title": "Choosing the Target Study",
-     "href": "82/choosing_study.html",
-     "hunks": 2
-    },
-    {
-     "file": "field_specific_mri.qmd",
-     "title": "Field-Specific Replication Challenges: An example from MRI research",
-     "href": "82/field_specific_mri.html",
-     "hunks": 1
-    }
-   ],
-   "otherFiles": [
-    "references.bib"
-   ]
-  }
  }
 }
