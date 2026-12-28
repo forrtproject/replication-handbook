@@ -60,7 +60,7 @@ While a single replication (or robustness reproduction) cannot provide conclusiv
 
 Although there is no comprehensive database with reproductions yet, researchers can check resources such as the Institute for Replication’s discussion paper series [<https://www.i4replication.org/papers>, cf. @BrodeurEtAl2024b], the ReplicationWiki [@Hoeffler2017], the CODECHECK register [<https://codecheck.org.uk/register/>, cf. @NuestEglen2021], or the Social Science Reproduction Platform (<https://www.socialsciencereproduction.org>).
 
-With regard to replications, researchers can browse the FORRT Library of Reproduction and Replication Attempts (FLoRA) [<https://forrt.org/explorer>, cf. @RoselerEtAl2024], though this does not (yet) provide a replacement for manual searches. The following table provides an overview of different types of *reproducibility checks*.
+With regard to replications, researchers can browse the FORRT Library of Reproduction and Replication Attempts (FLoRA) [<https://forrt.org/flora-explorer/>, cf. @RoselerEtAl2024], though this does not (yet) provide a replacement for manual searches. The following table provides an overview of different types of *reproducibility checks*.
 
 | Type | Checker | Nomination | Documentation | Format | Typical Time |
 |------------|------------|------------|------------|------------|------------|
