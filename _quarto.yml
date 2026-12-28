@@ -327,9 +327,9 @@ book:
         - execution_reproductions.qmd
         - execution_replications.qmd
         - discussion.qmd
+        - publishing.qmd
     - part: "Advanced Topics and Applications"
       chapters:
-        - publishing.qmd
         - field_specific_mri.qmd
         - field_specific_cls.qmd
         - multilab.qmd

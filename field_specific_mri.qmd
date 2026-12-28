@@ -46,7 +46,7 @@ fields may have different specialized requirements on these topics.
 Generally, false-positive findings are likely driven by a combination of
 low statistical power, a high number of researcher degrees of freedom
 and statistical tests, and biased motivation towards obtaining positive
-(i.e., significant) results [@Eklund2016, @Ioannidis2005]. Most of these factors are
+(i.e., significant) results [@Eklund2016; @Ioannidis2005]. Most of these factors are
 arguably aggravated in MRI studies, making replication research in this
 field particularly relevant albeit challenging. In addition, the
 analyzed data and obtained findings are characterized by a
