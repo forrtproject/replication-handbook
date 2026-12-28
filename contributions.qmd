@@ -43,6 +43,6 @@ We thank Patrick Smela for valuable ideas on defining replication success and Ab
 
 # Use of AI
 
-We used ChatGPT 4.1 to support the preparation of this work. Specifically, it helped us move text from Google Docs into Quarto, create the .bib reference file, and obtain feedback on an earlier draft. We also used it for formatting the Quarto book, for example to generate the style.css file that sets the background colour and font. This list reflects the AI uses documented so far and may not be exhaustive.
+We used ChatGPT 4.1 to support the preparation of this work. Specifically, it helped us move text from Google Docs into Quarto, create the .bib reference file, and obtain feedback on an earlier draft. We also used it for formatting the Quarto book, for example to set the background colour and font. VM used ChatGPT (GPT-5) to support the drafting of the chapter summaries, generate ideas for the reflective questions, refine language, and assist with formatting and rendering the Quarto book, and critically reviewed, revised, and verified all of this content. This list reflects the AI uses documented so far and may not be exhaustive.
 
-<!-- TODO (authors): confirm and extend this list of AI uses before release -->
+<!-- TODO (authors): confirm and extend this list of AI uses before release. Not yet covered: in-text citations added with ChatGPT (commit 58f7efb), and revisions drafted or reviewed by AI agents in pull requests. State whether AI generated or only reformatted .bib entries, and how they were checked. -->
