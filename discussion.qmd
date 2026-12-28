@@ -57,16 +57,19 @@ effects to yield the same result will reduce statistical power.
 
 Two studies can agree in providing little evidence either way. In a
 Bayesian reanalysis of 72 study pairs from the Reproducibility Project:
-Psychology, @EtzVandekerckhove2016 found that in 46 pairs (64%), neither
-study provided strong evidence for either hypothesis (a Bayes factor of
-at least 10 in favour of one hypothesis over the other).
+Psychology, which corrected the original results for publication bias,
+@EtzVandekerckhove2016 found that in 46 pairs (64%), neither study
+provided strong evidence for either hypothesis (a Bayes factor of at
+least 10 in favour of one hypothesis over the other).
 
 Even the direction in which we code effects can influence our conclusions.
 In a preprint, @Morey2026 shows that if we code each original estimate
 as positive and apply the same sign convention to its replication, we
 can observe an average decline even when the true effect is unchanged.
-We therefore recommend specifying in advance which direction counts as
-positive, independently of the observed results.
+When comparing or combining effects across studies, we therefore
+recommend choosing which direction counts as positive on theoretical or
+design grounds, independently of both the original and the replication
+results.
 
 Below, we present different approaches to assessing replication success
 as summarized by Heyard et al. [-@HeyardEtAl2025; see also
