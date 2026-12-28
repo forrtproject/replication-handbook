@@ -344,27 +344,6 @@
    ]
   }
  },
- "79": {
-  "head": "773650c003482e86647583ff001dde613bf0345e",
-  "tool": "9d514d406092",
-  "entry": {
-   "number": 79,
-   "title": "Restore the Altmetric image so the book renders again (#60)",
-   "url": "https://github.com/forrtproject/replication-handbook/pull/79",
-   "author": "LukasWallrich",
-   "updated": "2026-12-28",
-   "branch": "fix/issue-60-altmetric-image",
-   "chapters": [
-    {
-     "file": "choosing_study.qmd",
-     "title": "Choosing the Target Study",
-     "href": "79/choosing_study.html",
-     "hunks": 1
-    }
-   ],
-   "otherFiles": []
-  }
- },
  "80": {
   "head": "51c74c125617b92fc2c7f1ce6524df5b6819fa2e",
   "tool": "9d514d406092",
