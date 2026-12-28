@@ -405,5 +405,57 @@
     "_quarto.yml"
    ]
   }
+ },
+ "83": {
+  "head": "0a83fac3b3fb228f0fe2783d6d4fd8f12ebdbd9d",
+  "tool": "9d514d406092",
+  "entry": {
+   "number": 83,
+   "title": "Explain inconclusive replication evidence and apparent declines (#12)",
+   "url": "https://github.com/forrtproject/replication-handbook/pull/83",
+   "author": "LukasWallrich",
+   "updated": "2026-12-28",
+   "branch": "content/issue-12-replication-success",
+   "chapters": [
+    {
+     "file": "discussion.qmd",
+     "title": "Discussion",
+     "href": "83/discussion.html",
+     "hunks": 2
+    }
+   ],
+   "otherFiles": [
+    "references.bib"
+   ]
+  }
+ },
+ "82": {
+  "head": "465f557cc0248f0d6e157740514eb229133d973b",
+  "tool": "9d514d406092",
+  "entry": {
+   "number": 82,
+   "title": "Restore both MRI citations and remove nested citation brackets (#3)",
+   "url": "https://github.com/forrtproject/replication-handbook/pull/82",
+   "author": "LukasWallrich",
+   "updated": "2026-12-28",
+   "branch": "content/issue-3-citation-formatting",
+   "chapters": [
+    {
+     "file": "choosing_study.qmd",
+     "title": "Choosing the Target Study",
+     "href": "82/choosing_study.html",
+     "hunks": 2
+    },
+    {
+     "file": "field_specific_mri.qmd",
+     "title": "Field-Specific Replication Challenges: An example from MRI research",
+     "href": "82/field_specific_mri.html",
+     "hunks": 1
+    }
+   ],
+   "otherFiles": [
+    "references.bib"
+   ]
+  }
  }
 }
