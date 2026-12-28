@@ -21,7 +21,7 @@
   }
  },
  "38": {
-  "head": "5d64be6e2e0169b98ba0f0a316277e9dd1251d4c",
+  "head": "e3292db82fa000b677c7ac783c43e82d0071e61a",
   "tool": "9d514d406092",
   "entry": {
    "number": 38,
@@ -105,7 +105,7 @@
   }
  },
  "68": {
-  "head": "4a0d477e787e40e3cda6b4a6cef6dab58cb2e561",
+  "head": "a8c754f180b2dd33675917ef25a64ee7be4a2139",
   "tool": "9d514d406092",
   "entry": {
    "number": 68,
@@ -256,7 +256,7 @@
   }
  },
  "72": {
-  "head": "d3db18c3f7bdd4052d2e277a70e590fb744a8f1b",
+  "head": "626a60a4dbd79d7dd530f23c3b5b94744974a0af",
   "tool": "9d514d406092",
   "entry": {
    "number": 72,
@@ -266,6 +266,12 @@
    "updated": "2026-12-28",
    "branch": "content/issue-55-adversarial-collaborations",
    "chapters": [
+    {
+     "file": "choosing_study.qmd",
+     "title": "Choosing the Target Study",
+     "href": "72/choosing_study.html",
+     "hunks": 1
+    },
     {
      "file": "execution_replications.qmd",
      "title": "Execution of Replications",
@@ -430,7 +436,7 @@
   }
  },
  "82": {
-  "head": "465f557cc0248f0d6e157740514eb229133d973b",
+  "head": "6bfdf7cb738047387e994311cd28a5cb3737a0dd",
   "tool": "9d514d406092",
   "entry": {
    "number": 82,
