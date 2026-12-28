@@ -358,5 +358,52 @@
    ],
    "otherFiles": []
   }
+ },
+ "80": {
+  "head": "295be6d3f75d8b9af2786d5d14c2accc3704fff9",
+  "tool": "9d514d406092",
+  "entry": {
+   "number": 80,
+   "title": "Introduce shared steps before separate reproduction and replication guidance (#48)",
+   "url": "https://github.com/forrtproject/replication-handbook/pull/80",
+   "author": "LukasWallrich",
+   "updated": "2026-12-28",
+   "branch": "content/issue-48-shared-execution",
+   "chapters": [
+    {
+     "file": "_execution_replications.qmd",
+     "title": "_execution_replications",
+     "href": "80/_execution_replications.html",
+     "hunks": 57
+    },
+    {
+     "file": "choosing_study.qmd",
+     "title": "Choosing the Target Study",
+     "href": "80/choosing_study.html",
+     "hunks": 3
+    },
+    {
+     "file": "discussion.qmd",
+     "title": "Discussion",
+     "href": "80/discussion.html",
+     "hunks": 1
+    },
+    {
+     "file": "execution_placeholder.qmd",
+     "title": "DUMMY BLOCK",
+     "href": "80/execution_placeholder.html",
+     "hunks": 0
+    },
+    {
+     "file": "execution_reproductions.qmd",
+     "title": "Executing Replications and Reproductions",
+     "href": "80/execution_reproductions.html",
+     "hunks": 12
+    }
+   ],
+   "otherFiles": [
+    "_quarto.yml"
+   ]
+  }
  }
 }
