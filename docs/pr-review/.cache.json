@@ -256,7 +256,7 @@
   }
  },
  "80": {
-  "head": "51c74c125617b92fc2c7f1ce6524df5b6819fa2e",
+  "head": "3b4ff22a2183a594fbe8f9342bbcd33fd716a969",
   "tool": "9d514d406092",
   "entry": {
    "number": 80,
@@ -270,7 +270,7 @@
      "file": "_execution_replications.qmd",
      "title": "_execution_replications",
      "href": "80/_execution_replications.html",
-     "hunks": 57
+     "hunks": 56
     },
     {
      "file": "choosing_study.qmd",
@@ -285,16 +285,16 @@
      "hunks": 1
     },
     {
-     "file": "execution_placeholder.qmd",
-     "title": "DUMMY BLOCK",
-     "href": "80/execution_placeholder.html",
-     "hunks": 0
-    },
-    {
      "file": "execution_reproductions.qmd",
      "title": "Executing Replications and Reproductions",
      "href": "80/execution_reproductions.html",
      "hunks": 13
+    },
+    {
+     "file": "teaching_replication.qmd",
+     "title": "Mentoring Student Replications",
+     "href": "80/teaching_replication.html",
+     "hunks": 3
     }
    ],
    "otherFiles": [
