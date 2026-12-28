@@ -105,14 +105,14 @@
   }
  },
  "68": {
-  "head": "579c81a71fec7896a40cdaa54510154339f0bd67",
+  "head": "4a0d477e787e40e3cda6b4a6cef6dab58cb2e561",
   "tool": "9d514d406092",
   "entry": {
    "number": 68,
    "title": "Rename the FORRT Replication Database to FLoRA (#49)",
    "url": "https://github.com/forrtproject/replication-handbook/pull/68",
    "author": "LukasWallrich",
-   "updated": "2026-11-09",
+   "updated": "2026-12-28",
    "branch": "content/issue-49-flora",
    "chapters": [
     {
