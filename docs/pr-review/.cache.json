@@ -21,14 +21,14 @@
   }
  },
  "38": {
-  "head": "19585ea01e7cd13aa2159315679fbc311d433272",
+  "head": "5d64be6e2e0169b98ba0f0a316277e9dd1251d4c",
   "tool": "9d514d406092",
   "entry": {
    "number": 38,
    "title": "Add Use of AI statement (#2)",
    "url": "https://github.com/forrtproject/replication-handbook/pull/38",
    "author": "LukasWallrich",
-   "updated": "2026-06-28",
+   "updated": "2026-12-28",
    "branch": "content/issue-2-use-of-ai",
    "chapters": [
     {
@@ -336,6 +336,27 @@
     "images/multilab_timeline.png",
     "references.bib"
    ]
+  }
+ },
+ "79": {
+  "head": "773650c003482e86647583ff001dde613bf0345e",
+  "tool": "9d514d406092",
+  "entry": {
+   "number": 79,
+   "title": "Restore the Altmetric image so the book renders again (#60)",
+   "url": "https://github.com/forrtproject/replication-handbook/pull/79",
+   "author": "LukasWallrich",
+   "updated": "2026-12-28",
+   "branch": "fix/issue-60-altmetric-image",
+   "chapters": [
+    {
+     "file": "choosing_study.qmd",
+     "title": "Choosing the Target Study",
+     "href": "79/choosing_study.html",
+     "hunks": 1
+    }
+   ],
+   "otherFiles": []
   }
  }
 }
