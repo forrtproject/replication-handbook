@@ -132,14 +132,14 @@
   }
  },
  "67": {
-  "head": "d2dc5fb6483c2b11006978aa71dfa86d390d2862",
+  "head": "053cd05b537a2df073e5148cd4dcca5bc953a426",
   "tool": "9d514d406092",
   "entry": {
    "number": 67,
    "title": "Show the How to Cite section only in the PDF (#45)",
    "url": "https://github.com/forrtproject/replication-handbook/pull/67",
    "author": "LukasWallrich",
-   "updated": "2026-08-16",
+   "updated": "2026-12-28",
    "branch": "content/issue-45-landing-cite",
    "chapters": [
     {
