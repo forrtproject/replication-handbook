@@ -256,14 +256,14 @@
   }
  },
  "78": {
-  "head": "4126d2e21f33c1d10a4c54a5490b68f74dc5bc1a",
+  "head": "6044291e0058712945e3e730d68ee4311aad2ddd",
   "tool": "9d514d406092",
   "entry": {
    "number": 78,
    "title": "Add chapters on computational literary studies, multi-lab studies and mentoring student replications",
    "url": "https://github.com/forrtproject/replication-handbook/pull/78",
    "author": "LukasRoeseler",
-   "updated": "2026-11-25",
+   "updated": "2026-12-28",
    "branch": "content/new-chapters",
    "chapters": [
     {
