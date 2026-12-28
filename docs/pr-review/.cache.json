@@ -360,7 +360,7 @@
   }
  },
  "80": {
-  "head": "295be6d3f75d8b9af2786d5d14c2accc3704fff9",
+  "head": "51c74c125617b92fc2c7f1ce6524df5b6819fa2e",
   "tool": "9d514d406092",
   "entry": {
    "number": 80,
@@ -398,7 +398,7 @@
      "file": "execution_reproductions.qmd",
      "title": "Executing Replications and Reproductions",
      "href": "80/execution_reproductions.html",
-     "hunks": 12
+     "hunks": 13
     }
    ],
    "otherFiles": [
@@ -407,7 +407,7 @@
   }
  },
  "83": {
-  "head": "0a83fac3b3fb228f0fe2783d6d4fd8f12ebdbd9d",
+  "head": "7ebc72641376b754f21f1ccd494d99ca49a47862",
   "tool": "9d514d406092",
   "entry": {
    "number": 83,
